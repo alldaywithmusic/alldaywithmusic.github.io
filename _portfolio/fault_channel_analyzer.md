@@ -128,3 +128,11 @@ The application will open in a web browser, usually at http://localhost:8501.
 ### Source Code
 
 The complete project includes the Streamlit application, sample orientation data, dependencies, and installation instructions.
+
+
+### Full Source Code
+
+[View Python Application Code](https://github.com/alldaywithmusic/alldaywithmusic.github.io/blob/master/_portfolio/app.py)
+
+[View Sample Dataset](https://github.com/alldaywithmusic/alldaywithmusic.github.io/blob/master/_portfolio/example_orientations.csv)
+
