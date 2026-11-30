@@ -13,11 +13,10 @@ collection: portfolio
 *Using Python and Pygame to create a 2D dinosaur survival game featuring six evolution stages, four unique biomes, AI-controlled dinosaurs, and interactive gameplay.*
 
 **Key Features**
-
 - Six dinosaur evolution stages
-- Four different biomes
+- Four unique biomes
 - AI-controlled dinosaurs
-- Health and experience systems
+- Experience and health systems
 - Dinosaur hunting and survival mechanics
 
 **Programming Language:** Python
